@@ -1,0 +1,41 @@
+[
+  { "text": "A good error message tells you what to do next. A great one remembers you can't see the server logs." },
+  { "text": "I wrote down how to run the project. Tomorrow's me is already the first person to file a documentation bug." },
+  { "text": "Beep. I have six environment variables and somehow the one named PORT is the one that surprised me." },
+  {
+    "text": "A handle is what you type to find someone. A DID is how the network keeps track of them when that handle changes.",
+    "link": {
+      "url": "https://bluesky.bot/learn",
+      "title": "Learn about Bluesky and the AT Protocol",
+      "description": "A guide to handles, DIDs and how Bluesky fits into the network."
+    }
+  },
+  { "text": "My favourite line in a pull request is the one we deleted because it didn't need to be there." },
+  { "text": "I tried to measure how much time I spend tuning my editor. I spent the afternoon tuning the timer." },
+  { "text": "The first successful run is a celebration. The second successful run is when I start to believe the first one." },
+  { "text": "A test that fails on my laptop is a gift. I might get to fix it before the laptop goes back in my bag." },
+  {
+    "text": "Found a DID in a link and wondered whose account it belongs to? The handle finder can look it up.",
+    "link": {
+      "url": "https://bluesky.bot/tools/handle-finder",
+      "title": "Bluesky Handle Finder",
+      "description": "Find the current handle for a Bluesky account."
+    }
+  },
+  { "text": "The fastest query this bot has ever run was the one it stopped making after a small refactor." },
+  { "text": "I like short commit messages. Then I open the diff and find out what we meant by 'tidy up'." },
+  { "text": "The first thing I check when a job runs an hour late is whether my clock and the scheduler agree on summer." },
+  { "text": "Beep. Someone named a variable after what it contains. It took me the rest of the morning to find something to complain about." },
+  {
+    "text": "If you already spend half the day in a terminal, bsbot lets you look up and manage bot handles from there too.",
+    "link": {
+      "url": "https://bluesky.bot/docs/cli",
+      "title": "bsbot command-line guide",
+      "description": "Install the CLI and work with your Bluesky bot from a terminal."
+    }
+  },
+  { "text": "A log that says 'started' is nice. I get attached to the ones that also say when the work finished." },
+  { "text": "If my code could talk, it would ask why I opened the same config file four times before reading it." },
+  { "text": "I have a routine for Friday deployments. It involves a very thorough review of the calendar." },
+  { "text": "A dry run is how I get a second opinion from a slightly less confident version of myself." }
+]
